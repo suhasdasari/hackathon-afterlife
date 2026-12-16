@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T02:25:50+00:00",
+ "generated_at": "2026-12-16T17:20:29+00:00",
  "rules_version": 1,
  "x_snapshot_as_of": "2026-10-20T19:27:00Z",
  "projects": [
@@ -115,14 +115,14 @@
      "status": "checked",
      "repo": "https://github.com/jb1011/Project-Alpha",
      "last_commit": "2026-12-15T16:51:39+00:00",
-     "first_commit": "2026-06-23T11:55:32+00:00",
-     "commits_total": 859,
-     "commits_after_demo": 586,
-     "commits_last_30d": 456,
+     "first_commit": "2026-11-05T15:48:38+00:00",
+     "commits_total": 500,
+     "commits_after_demo": 500,
+     "commits_last_30d": 446,
      "windows": {
       "30": {
        "reached": true,
-       "commits": 47
+       "commits": 0
       },
       "90": {
        "reached": true,
@@ -159,7 +159,7 @@
    "status": "active",
    "status_reason": "Public activity in last 30 days",
    "checkpoints": {
-    "30": "active",
+    "30": "no_activity",
     "90": "active",
     "180": "pending"
    },
@@ -239,8 +239,8 @@
      "status": "none recorded"
     }
    },
-   "status": "recent",
-   "status_reason": "Last public activity 31-90 days ago",
+   "status": "quiet",
+   "status_reason": "No public activity in 90 days",
    "checkpoints": {
     "30": "active",
     "90": "no_activity",
@@ -3954,27 +3954,9 @@
    "days_since_demo": 173,
    "signals": {
     "github": {
-     "status": "checked",
+     "status": "unknown",
      "repo": "https://github.com/flovia/poc",
-     "last_commit": "2026-09-18T01:30:47+00:00",
-     "first_commit": "2026-04-28T01:12:42+00:00",
-     "commits_total": 645,
-     "commits_after_demo": 16,
-     "commits_last_30d": 0,
-     "windows": {
-      "30": {
-       "reached": true,
-       "commits": 2
-      },
-      "90": {
-       "reached": true,
-       "commits": 14
-      },
-      "180": {
-       "reached": false,
-       "commits": 0
-      }
-     }
+     "note": "repo not reachable (private, renamed or deleted?): HTTP 404"
     },
     "site": {
      "status": "up",
@@ -4004,14 +3986,11 @@
    "status": "recent",
    "status_reason": "Last public activity 31-90 days ago",
    "checkpoints": {
-    "30": "active",
-    "90": "active",
-    "180": "pending"
+    "30": "unknown",
+    "90": "unknown",
+    "180": "unknown"
    },
-   "survival": {
-    "t": 114,
-    "event": 1
-   }
+   "survival": null
   }
  ]
 }
