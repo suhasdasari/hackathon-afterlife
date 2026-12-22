@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:37:28+00:00",
+ "generated_at": "2026-12-22T14:12:42+00:00",
  "rules_version": 1,
  "x_snapshot_as_of": "2026-10-20T19:27:00Z",
  "projects": [
@@ -27,7 +27,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 96,
+   "days_since_demo": 97,
    "signals": {
     "github": {
      "status": "checked",
@@ -109,20 +109,20 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 96,
+   "days_since_demo": 97,
    "signals": {
     "github": {
      "status": "checked",
      "repo": "https://github.com/jb1011/Project-Alpha",
      "last_commit": "2026-12-17T15:58:07+00:00",
-     "first_commit": "2026-06-23T11:55:32+00:00",
-     "commits_total": 868,
-     "commits_after_demo": 595,
+     "first_commit": "2026-11-08T12:44:07+00:00",
+     "commits_total": 500,
+     "commits_after_demo": 500,
      "commits_last_30d": 427,
      "windows": {
       "30": {
        "reached": true,
-       "commits": 47
+       "commits": 0
       },
       "90": {
        "reached": true,
@@ -159,12 +159,12 @@
    "status": "active",
    "status_reason": "Public activity in last 30 days",
    "checkpoints": {
-    "30": "active",
+    "30": "no_activity",
     "90": "active",
     "180": "pending"
    },
    "survival": {
-    "t": 96,
+    "t": 97,
     "event": 0
    }
   },
@@ -192,7 +192,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 96,
+   "days_since_demo": 97,
    "signals": {
     "github": {
      "status": "checked",
@@ -275,7 +275,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 96,
+   "days_since_demo": 97,
    "signals": {
     "github": {
      "status": "checked",
@@ -358,7 +358,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 96,
+   "days_since_demo": 97,
    "signals": {
     "github": {
      "status": "checked",
@@ -441,7 +441,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 96,
+   "days_since_demo": 97,
    "signals": {
     "github": {
      "status": "checked",
@@ -524,7 +524,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 96,
+   "days_since_demo": 97,
    "signals": {
     "github": {
      "status": "checked",
@@ -607,7 +607,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 96,
+   "days_since_demo": 97,
    "signals": {
     "github": {
      "status": "checked",
@@ -690,7 +690,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 85,
+   "days_since_demo": 86,
    "signals": {
     "github": {
      "status": "checked",
@@ -773,7 +773,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 85,
+   "days_since_demo": 86,
    "signals": {
     "github": {
      "status": "checked",
@@ -828,7 +828,7 @@
     "180": "pending"
    },
    "survival": {
-    "t": 85,
+    "t": 86,
     "event": 0
    }
   },
@@ -856,7 +856,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 85,
+   "days_since_demo": 86,
    "signals": {
     "github": {
      "status": "checked",
@@ -882,10 +882,10 @@
      }
     },
     "site": {
-     "status": "up",
+     "status": "down",
      "url": "https://mac-studio.taila649e1.ts.net/experience?lang=en&view=discover",
-     "http": 200,
-     "final_url": "https://mac-studio.taila649e1.ts.net/experience?lang=en&view=discover"
+     "http": null,
+     "note": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     "x": {
      "status": "unknown",
@@ -939,7 +939,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 85,
+   "days_since_demo": 86,
    "signals": {
     "github": {
      "status": "checked",
@@ -1022,7 +1022,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 85,
+   "days_since_demo": 86,
    "signals": {
     "github": {
      "status": "checked",
@@ -1105,7 +1105,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 85,
+   "days_since_demo": 86,
    "signals": {
     "github": {
      "status": "checked",
@@ -1188,7 +1188,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 85,
+   "days_since_demo": 86,
    "signals": {
     "github": {
      "status": "checked",
@@ -1270,7 +1270,7 @@
    "link_sources": {
     "repo": "listing page"
    },
-   "days_since_demo": 85,
+   "days_since_demo": 86,
    "signals": {
     "github": {
      "status": "checked",
@@ -1354,7 +1354,7 @@
     "repo": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 148,
+   "days_since_demo": 149,
    "signals": {
     "github": {
      "status": "checked",
@@ -1438,7 +1438,7 @@
     "repo": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 148,
+   "days_since_demo": 149,
    "signals": {
     "github": {
      "status": "checked",
@@ -1521,7 +1521,7 @@
     "repo": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 148,
+   "days_since_demo": 149,
    "signals": {
     "github": {
      "status": "checked",
@@ -1605,7 +1605,7 @@
     "repo": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 148,
+   "days_since_demo": 149,
    "signals": {
     "github": {
      "status": "checked",
@@ -1689,7 +1689,7 @@
     "repo": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 148,
+   "days_since_demo": 149,
    "signals": {
     "github": {
      "status": "checked",
@@ -1744,7 +1744,7 @@
     "180": "pending"
    },
    "survival": {
-    "t": 148,
+    "t": 149,
     "event": 0
    }
   },
@@ -1773,7 +1773,7 @@
     "repo": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 148,
+   "days_since_demo": 149,
    "signals": {
     "github": {
      "status": "checked",
@@ -1856,7 +1856,7 @@
     "repo": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 148,
+   "days_since_demo": 149,
    "signals": {
     "github": {
      "status": "checked",
@@ -1940,7 +1940,7 @@
     "repo": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 148,
+   "days_since_demo": 149,
    "signals": {
     "github": {
      "status": "checked",
@@ -2024,7 +2024,7 @@
     "repo": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 148,
+   "days_since_demo": 149,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2087,7 +2087,7 @@
     "repo": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 148,
+   "days_since_demo": 149,
    "signals": {
     "github": {
      "status": "checked",
@@ -2164,7 +2164,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 70,
+   "days_since_demo": 71,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2220,7 +2220,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 70,
+   "days_since_demo": 71,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2276,7 +2276,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 67,
+   "days_since_demo": 68,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2331,7 +2331,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 67,
+   "days_since_demo": 68,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2386,7 +2386,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 67,
+   "days_since_demo": 68,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2444,7 +2444,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 67,
+   "days_since_demo": 68,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2499,7 +2499,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2555,7 +2555,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2608,7 +2608,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2664,7 +2664,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2717,7 +2717,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2771,7 +2771,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2827,7 +2827,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2880,7 +2880,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2936,7 +2936,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -2992,7 +2992,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3045,7 +3045,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3101,7 +3101,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3157,7 +3157,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 116,
+   "days_since_demo": 117,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3213,7 +3213,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 74,
+   "days_since_demo": 75,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3268,7 +3268,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 74,
+   "days_since_demo": 75,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3323,7 +3323,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 74,
+   "days_since_demo": 75,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3378,7 +3378,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 74,
+   "days_since_demo": 75,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3432,7 +3432,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 74,
+   "days_since_demo": 75,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3487,7 +3487,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 74,
+   "days_since_demo": 75,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3540,7 +3540,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 74,
+   "days_since_demo": 75,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3593,7 +3593,7 @@
    "token_address": null,
    "contract": null,
    "discovered": {},
-   "days_since_demo": 88,
+   "days_since_demo": 89,
    "signals": {
     "github": {
      "status": "checked",
@@ -3679,7 +3679,7 @@
     "x_handle": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 178,
+   "days_since_demo": 179,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3747,7 +3747,7 @@
     "x_handle": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 178,
+   "days_since_demo": 179,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3815,7 +3815,7 @@
     "x_handle": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 178,
+   "days_since_demo": 179,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3886,7 +3886,7 @@
     "repo": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 178,
+   "days_since_demo": 179,
    "signals": {
     "github": {
      "status": "unknown",
@@ -3951,7 +3951,7 @@
     "x_handle": "listing page",
     "website": "listing page"
    },
-   "days_since_demo": 178,
+   "days_since_demo": 179,
    "signals": {
     "github": {
      "status": "unknown",
